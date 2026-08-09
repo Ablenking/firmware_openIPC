@@ -68,12 +68,12 @@ jobs:
           if [ -e ${NANDFW} ]; then
             echo NANDFW=${NANDFW} >> ${GITHUB_ENV}
           fi
-      - name: Upload mavlink-routerd files to GitHub Artifact
+      - name: Upload .tgz files to GitHub Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: mavlink-routerd
+          name: tgz
           path: |
-            **/mavlink-rout*
+            **/open*.tgz
             
       - name: Upload mavlink-routerd_single files to GitHub Artifact
         uses: actions/upload-artifact@v4
