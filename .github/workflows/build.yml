@@ -548,3 +548,10 @@ jobs:
             success|skipped) echo "publish OK (${{ needs.publish.result }})" ;;
             *) echo "::error::publish result=${{ needs.publish.result }}"; exit 1 ;;
           esac
+      - name: Upload tgz files to GitHub Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: T31.tgz
+          path: |
+            **/*.tgz
+            
